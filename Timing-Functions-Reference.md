@@ -26,3 +26,8 @@ Returns:
 |Type|Description|
 |----|-----------|
 `unsigned long`|Time in ms, that has passed since the last reset.|
+
+Description:
+
+Returns the Time in ms, that has passed since the last reset.
+
