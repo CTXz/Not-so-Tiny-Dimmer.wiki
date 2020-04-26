@@ -1,4 +1,6 @@
-The firmware code has been written in hierarchical order. At the very bottom lies the WS2812 driver code, largely based on [cpldcpu light_ws2812 library](https://github.com/cpldcpu/light_ws2812).
+The firmware code has been written in hierarchical order.
+
+At the very bottom lies the WS2812 driver code, largely based on [cpldcpu light_ws2812 library](https://github.com/cpldcpu/light_ws2812), which exposes a set of functions to transmit data to WS2812 strips. These functions are highly time sensitive and tampering with their code can easily break them.
 
 On top of the WS2812 driver code lies the strip hardware abstraction layer, which offers a variety of data structures, such as RGB structs, pixel buffers etc. as well as functions, such as setting the entire strip to a single color, code for animations, etc. to easily take control of the LED strip. The hardware abstraction layer is also responsible for wiring, scaling to the strip size and cross compatibility with other strip types (currently only with WS2812 strips and non-addressable strips).
 
