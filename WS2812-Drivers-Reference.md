@@ -1,6 +1,3 @@
-<!-- omit in toc -->
-# WS2812 driver code
-
 The core WS2812 driver code is defined in [`src/ws2812.c`]() and exposes a set of core functions to drive the WS2812 strip. The code is largely based on [cpldcpu light_ws2812 library](https://github.com/cpldcpu/light_ws2812).
 
 - [`ws2812_prep_tx()`](#ws2812preptx)
