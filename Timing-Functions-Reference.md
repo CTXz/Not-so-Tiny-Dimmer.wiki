@@ -11,7 +11,7 @@ The implementation of such a primitive abstract timer has its advantages as well
 
 Description:
 
-Increases the timer counter every time timer0 overflows.
+Increases the timer counter every time timer0 overflow interrupt is triggered.
 
 ## `reset_timer()`
 
