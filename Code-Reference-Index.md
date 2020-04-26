@@ -8,7 +8,7 @@ The highest layer is the configuration layer, which allows for the customization
 
 Hardware input and patch switching is handled in the main file.
 
-- [ws2812.*](ws2812-ref.md) - WS2812 driver code
+- [ws2812.*](WS2812-Drivers-Reference) - WS2812 driver code
 - [time.*](time-ref.md) - AVR timing functions
 - [strip.*](strip-ref.md) - RGB strip hardware abstraction
 - [config.h](config-ref.md) - Firmware configuration file
